@@ -1,0 +1,122 @@
+.pi-directory {
+  --pid-ink: #1c2b45;
+  --pid-muted: #78849a;
+  --pid-line: #e5e9f0;
+  width: 100%;
+  color: var(--pid-ink);
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.pi-directory * { box-sizing: border-box; }
+.pid-header { display:flex; align-items:center; justify-content:space-between; gap:18px; margin:0 0 15px; }
+.pid-header h2 { margin:0; color:#1e2d49; font-size:19px; font-weight:680; letter-spacing:-.02em; }
+.pid-search { width:min(330px, 55%); height:39px; display:flex; align-items:center; gap:9px; padding:0 11px; border:1px solid #dfe4ec; border-radius:9px; background:#fff; }
+.pid-search:focus-within { border-color:#8ba3ed; box-shadow:0 0 0 3px #3158d414; }
+.pid-search svg { width:16px; height:16px; flex:none; fill:none; stroke:#8490a4; stroke-width:1.7; stroke-linecap:round; }
+.pid-search input { width:100%; min-width:0; padding:0; border:0!important; outline:0!important; box-shadow:none!important; color:#25334d; background:transparent!important; font-size:12px!important; }
+.pid-table-wrap { overflow:auto; border:1px solid var(--pid-line); border-radius:12px; background:#fff; box-shadow:0 3px 12px #243a5a08; }
+.pid-table { width:100%; border-collapse:collapse; }
+.pid-table thead { background:#f6f8fc; }
+.pid-table th { padding:0; border-bottom:1px solid var(--pid-line); text-align:left; white-space:nowrap; }
+.pid-table th button { width:100%; display:flex; align-items:center; justify-content:flex-start; gap:7px; padding:13px 17px; border:0; color:#748098; background:transparent; font:700 11px/1.3 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing:.075em; text-align:left; text-transform:uppercase; cursor:pointer; }
+.pid-table th button:hover { color:#3158d4; background:#eff3ff; }
+.pid-table th button span { color:#9aa5b7; font-size:12px; }
+.pid-table th[aria-sort="ascending"] button span, .pid-table th[aria-sort="descending"] button span { color:#3158d4; }
+.pid-table td { padding:14px 17px; border-bottom:1px solid #edf0f5; color:#44526a; font-size:13px; }
+.pid-table tbody tr:last-child td { border-bottom:0; }
+.pid-table tbody tr:hover { background:#f8faff; }
+.pid-table tbody tr.pid-row { cursor:pointer; outline:0; }
+.pid-table tbody tr.pid-row:focus { background:#f3f6ff; box-shadow:inset 3px 0 #5576d5; }
+.pid-row[aria-expanded="true"] { background:#f7f9ff; }
+.pid-table td strong { color:#25334d; font-weight:630; }
+.pid-chevron { float:right; margin-left:9px; color:#98a3b6; font-size:17px; line-height:1; }
+.pid-row:hover .pid-chevron, .pid-row[aria-expanded="true"] .pid-chevron { color:#3158d4; }
+.pid-table code { padding:4px 7px; border:1px solid #e8ecf3; border-radius:6px; color:#455674; background:#f8f9fc; font-size:11px; }
+.pid-status { display:inline-flex; align-items:center; gap:7px; color:#536078; font-size:10px; white-space:nowrap; }
+.pid-dot { width:7px; height:7px; border-radius:50%; background:#aeb6c4; }
+.pid-dot.green { background:#2db47c; box-shadow:0 0 0 3px #2db47c19; }
+.pid-dot.red { background:#e16868; box-shadow:0 0 0 3px #e1686818; }
+.pid-dot.amber { background:#e5a331; box-shadow:0 0 0 3px #e5a33122; }
+.pid-muted { color:#b0b7c5; }
+.pid-empty { padding:28px 17px!important; color:#8994a7!important; font-size:12px!important; text-align:center; }
+.pid-footer { display:flex; justify-content:space-between; align-items:center; padding:10px 3px 0; color:#919bad; font-size:10px; }
+.pid-footer button { padding:4px 8px; border:0; color:#536b9c; background:transparent; font-size:10px; cursor:pointer; }
+.pid-footer button:hover { color:#3158d4; }
+.pid-pagination { display:flex; align-items:center; gap:8px; }
+.pid-pagination[hidden] { display:none; }
+.pid-pagination label { display:flex; align-items:center; gap:6px; }
+.pid-pagination select { padding:5px 7px; border:1px solid #e1e6ef; border-radius:6px; color:#536078; background:#fff; font:inherit; }
+.pid-pagination button:disabled { opacity:.42; cursor:default; }
+.pid-row .pid-chevron { transition:transform .15s ease; }
+.pid-row:hover .pid-chevron { color:#3158d4; }
+.pid-modal { position:fixed; z-index:100000; inset:0; display:none; align-items:center; justify-content:center; padding:24px; }
+.pid-modal.is-open { display:flex; }
+.pid-modal-backdrop { position:absolute; inset:0; background:#15213a8c; backdrop-filter:blur(3px); }
+.pid-dialog { position:relative; z-index:1; display:flex; width:min(720px,100%); max-height:min(90vh,850px); flex-direction:column; overflow:hidden; border:1px solid #fff; border-radius:16px; background:#fff; box-shadow:0 24px 80px #10234a38; animation:pid-dialog-in .18s ease-out; }
+@keyframes pid-dialog-in { from { opacity:0; transform:translateY(8px) scale(.99); } to { opacity:1; transform:none; } }
+.pid-dialog-head { display:flex; flex:none; align-items:center; justify-content:space-between; gap:20px; padding:19px 23px 15px; border-bottom:1px solid #edf0f5; }
+.pid-dialog-head p { margin:0 0 4px; color:#7e8ba2; font-size:10px; font-weight:750; letter-spacing:.12em; }
+.pid-dialog-head h3 { margin:0; color:#1e2d49; font-size:20px; font-weight:680; letter-spacing:-.02em; }
+.pid-modal-close { width:34px; height:34px; display:grid; flex:none; place-items:center; border:1px solid #e3e8f0; border-radius:9px; color:#748097; background:#fff; font-size:23px; line-height:1; cursor:pointer; }
+.pid-modal-close:hover { color:#3158d4; background:#f6f8fd; }
+.pid-dialog-content { overflow:auto; padding:20px 23px 23px; }
+.pid-detail { padding:0; }
+.pid-detail-head { display:flex; align-items:center; gap:11px; margin-bottom:17px; }
+.pid-brand-mark { min-width:82px; height:38px; display:inline-flex; flex:none; align-items:center; justify-content:center; padding:0 10px; border:1px solid transparent; border-radius:9px; color:#3158d4; background:#e9efff; font-size:10px; font-weight:800; letter-spacing:.035em; white-space:nowrap; }
+.pid-brand-mark svg { width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+.pid-logo-canon { border-color:#f5dadd; color:#c8102e; background:#fff4f5; font-family:Georgia,serif; font-size:14px; letter-spacing:-.04em; }
+.pid-logo-kyocera { border-color:#dbe4f3; color:#173f72; background:#f0f5fc; font-size:10px; letter-spacing:.04em; }
+.pid-logo-konica { min-width:112px; border-color:#dce4f2; color:#24477d; background:#f2f5fa; font-size:8px; letter-spacing:.025em; }
+.pid-logo-hp { min-width:43px; border-color:#d6edf9; color:#0096d6; background:#effaff; font-size:23px; font-weight:650; letter-spacing:-.1em; }
+.pid-logo-brother { color:#17479b; background:#eef3fc; font-size:12px; font-weight:750; letter-spacing:-.055em; }
+.pid-logo-epson { color:#173f87; background:#f0f4fb; font-size:11px; font-weight:850; letter-spacing:.045em; }
+.pid-logo-ricoh { color:#d1262e; background:#fff2f3; font-size:11px; letter-spacing:.08em; }
+.pid-logo-xerox { color:#d31f2a; background:#fff3f4; font-size:12px; font-weight:750; letter-spacing:-.04em; }
+.pid-logo-sharp { color:#c8102e; background:#fff3f4; font-size:12px; font-style:italic; letter-spacing:.035em; }
+.pid-logo-samsung { color:#1428a0; background:#f0f2fc; font-size:9px; letter-spacing:.025em; }
+.pid-logo-lexmark { color:#2f3b4e; background:#f0f2f5; font-size:9px; letter-spacing:.05em; }
+.pid-logo-toshiba { color:#c51f2b; background:#fff3f4; font-size:9px; letter-spacing:.025em; }
+.pid-logo-oki { color:#d21f2b; background:#fff3f4; font-size:14px; font-style:italic; }
+.pid-logo-pantum { color:#3e52a1; background:#f1f3fc; font-size:9px; }
+.pid-logo-fujifilm { color:#d9232e; background:#fff3f4; font-size:9px; letter-spacing:.02em; }
+.pid-logo-generic { min-width:43px; color:#70809d; background:#f1f4f9; }
+.pid-detail-head > div { min-width:0; }
+.pid-detail-head > div strong, .pid-detail-head > div small { display:block; }
+.pid-detail-head > div strong { overflow:hidden; color:#273650; font-size:14px; text-overflow:ellipsis; white-space:nowrap; }
+.pid-detail-head > div small { margin-top:3px; color:#8d98aa; font-size:11px; }
+.pid-detail-status { margin-left:auto; }
+.pid-detail-status .pid-status { font-size:11px; }
+.pid-info-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px 20px; }
+.pid-info-field { min-width:0; color:#40506a; font-size:14px; line-height:1.5; overflow-wrap:anywhere; }
+.pid-info-field > small { display:block; margin-bottom:4px; color:#6f7d93; font-size:11px; font-weight:600; }
+.pid-detail-empty { color:#adb5c2; }
+.pid-notes { grid-column:1 / -1; }
+.pid-notes > span { display:block; white-space:pre-wrap; }
+.pid-password-value { display:flex; align-items:center; gap:8px; min-height:17px; }
+.pid-masked { letter-spacing:.12em; }
+.pid-reveal { padding:3px 7px; border:0; border-radius:4px; color:#3158d4; background:transparent; font-size:11px; cursor:pointer; }
+.pid-reveal:hover { background:#edf2ff; }
+.pid-consumables { margin-top:18px; padding-top:13px; border-top:1px solid #e9edf4; }
+.pid-consumables h3 { margin:0 0 11px; color:#56647b; font-size:11px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; }
+.pid-supply-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px 20px; }
+.pid-supply { min-width:0; }
+.pid-supply-top { display:flex; justify-content:space-between; gap:8px; color:#58657a; font-size:12px; }
+.pid-supply-top span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.pid-supply-top strong { flex:none; color:#344769; font-size:12px; }
+.pid-supply-track { height:5px; margin-top:5px; overflow:hidden; border-radius:10px; background:#e8ecf3; }
+.pid-supply-track i { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg,#5579df,#3e64cf); }
+.pid-supply small, .pid-no-supplies { display:block; margin-top:4px; color:#6f7d93; font-size:11px; }
+.pid-no-supplies { margin-bottom:0; }
+body.pid-modal-open { overflow:hidden; }
+@media (max-width: 650px) {
+  .pid-header { align-items:flex-start; flex-direction:column; }
+  .pid-search { width:100%; }
+  .pid-table { min-width:590px; }
+  .pid-footer { flex-wrap:wrap; gap:8px; }
+  .pid-pagination { order:3; width:100%; justify-content:center; flex-wrap:wrap; }
+  .pid-info-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .pid-supply-grid { grid-template-columns:1fr; }
+  .pid-modal { padding:8px; }
+  .pid-dialog { max-height:96vh; border-radius:12px; }
+  .pid-dialog-head { padding:16px 17px 13px; }
+  .pid-dialog-content { padding:16px 17px 19px; }
+}

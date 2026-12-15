@@ -1,0 +1,17 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local packages and generated assets
+*.zip
+/vendor/
+/node_modules/
+
+# Local WordPress installations and secrets
+wp-config.php
+wp-content/
+.env
+.env.*
+!.env.example
