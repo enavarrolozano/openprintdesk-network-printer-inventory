@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">OpenPrintDesk administration dashboard preview</title>
+  <desc id="desc">Illustrative administration dashboard with fictional printer data.</desc>
+  <rect width="1280" height="760" fill="#f5f7fb"/>
+  <rect width="1280" height="76" fill="#1e3674"/>
+  <rect x="34" y="18" width="40" height="40" rx="12" fill="#2b478b" stroke="#53699b"/>
+  <path d="M45 31h18v13H45zM48 27h12v4M48 47h12v5H48z" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="88" y="39" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">OpenPrintDesk</text>
+  <text x="88" y="57" fill="#c6d1ed" font-family="Arial,sans-serif" font-size="11">Network Printer Inventory</text>
+  <circle cx="1104" cy="38" r="5" fill="#53d39a"/><text x="1118" y="43" fill="#d5def3" font-family="Arial,sans-serif" font-size="12">MONITORIZACIÓN ACTIVA</text>
+  <rect x="0" y="76" width="210" height="684" fill="#18243a"/>
+  <text x="28" y="120" fill="#9eabc5" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">OPENPRINTDESK</text>
+  <rect x="14" y="139" width="182" height="42" rx="7" fill="#2b478b"/><text x="48" y="165" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700">▤  Impresoras</text>
+  <text x="48" y="211" fill="#c1cadb" font-family="Arial,sans-serif" font-size="13">⚙  Ajustes</text>
+  <text x="240" y="126" fill="#6f7fa0" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">PANEL DE CONTROL</text>
+  <text x="240" y="163" fill="#1b2944" font-family="Arial,sans-serif" font-size="31" font-weight="700">Impresoras</text>
+  <text x="240" y="190" fill="#758199" font-family="Arial,sans-serif" font-size="14">Inventario y estado de los dispositivos de red</text>
+  <rect x="1024" y="134" width="220" height="45" rx="9" fill="#3158d4"/><text x="1048" y="163" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">＋  Añadir impresora</text>
+  <rect x="240" y="216" width="1004" height="79" rx="12" fill="#fffaf0" stroke="#f1e4c9"/>
+  <circle cx="270" cy="255" r="16" fill="#fff0d0"/><text x="265" y="261" fill="#a66b12" font-family="Arial,sans-serif" font-size="19" font-weight="700">!</text>
+  <text x="300" y="251" fill="#4e3b1b" font-family="Arial,sans-serif" font-size="13" font-weight="700">1 impresora requiere atención</text>
+  <text x="300" y="270" fill="#8d7b5b" font-family="Arial,sans-serif" font-size="11">Hay consumibles bajos en un dispositivo.</text>
+  <rect x="934" y="238" width="96" height="34" rx="7" fill="#fff" stroke="#eeddbd"/><text x="952" y="260" fill="#62460f" font-family="Arial,sans-serif" font-size="11">Todas</text>
+  <rect x="1038" y="238" width="180" height="34" rx="7" fill="#fff" stroke="#eeddbd"/><text x="1055" y="260" fill="#77694f" font-family="Arial,sans-serif" font-size="11">Consumibles bajos</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="240" y="315" width="321" height="114" rx="12" fill="#fff" stroke="#e6eaf1"/><text x="261" y="346" fill="#6e7890" font-size="12">IMPRESORAS REGISTRADAS</text><text x="261" y="388" fill="#18243a" font-size="31" font-weight="700">8</text><text x="261" y="411" fill="#98a1b2" font-size="11">En todos los grupos</text><circle cx="521" cy="349" r="17" fill="#edf2ff"/><text x="515" y="355" fill="#4167ce" font-size="17">▤</text>
+    <rect x="573" y="315" width="321" height="114" rx="12" fill="#fff" stroke="#e6eaf1"/><text x="594" y="346" fill="#6e7890" font-size="12">EN LÍNEA</text><text x="594" y="388" fill="#18243a" font-size="31" font-weight="700">7</text><text x="594" y="411" fill="#98a1b2" font-size="11">Última comprobación reciente</text><circle cx="854" cy="349" r="17" fill="#e9f8f0"/><circle cx="854" cy="349" r="6" fill="#2db47c"/>
+    <rect x="906" y="315" width="338" height="114" rx="12" fill="#fff" stroke="#e6eaf1"/><text x="927" y="346" fill="#6e7890" font-size="12">INCIDENCIAS</text><text x="927" y="388" fill="#18243a" font-size="31" font-weight="700">1</text><text x="927" y="411" fill="#98a1b2" font-size="11">Pendiente de revisión</text><circle cx="1203" cy="349" r="17" fill="#fff6e6"/><text x="1198" y="355" fill="#b47c1f" font-size="17">!</text>
+  </g>
+  <rect x="240" y="449" width="1004" height="258" rx="13" fill="#fff" stroke="#e6eaf1"/>
+  <text x="262" y="485" fill="#1b2944" font-family="Arial,sans-serif" font-size="16" font-weight="700">Inventario de impresoras</text>
+  <text x="262" y="505" fill="#8a94a7" font-family="Arial,sans-serif" font-size="11">Busca, filtra y abre una ficha para gestionar cada dispositivo.</text>
+  <rect x="969" y="466" width="250" height="36" rx="8" fill="#fff" stroke="#e3e7ef"/><text x="987" y="489" fill="#9aa3b2" font-family="Arial,sans-serif" font-size="11">⌕  Buscar impresoras…</text>
+  <rect x="241" y="522" width="1002" height="36" fill="#f8f9fc"/><g fill="#7c879c" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".7"><text x="263" y="545">ESTADO</text><text x="393" y="545">UBICACIÓN</text><text x="590" y="545">NOMBRE DE COLA</text><text x="889" y="545">DIRECCIÓN IP</text><text x="1087" y="545">ÚLTIMA COMPROBACIÓN</text></g>
+  <g font-family="Arial,sans-serif" font-size="12"><circle cx="272" cy="583" r="5" fill="#2db47c"/><text x="284" y="587" fill="#536078">En línea</text><text x="393" y="587" fill="#40506a">Oficina demo</text><text x="590" y="587" fill="#25334d" font-weight="700">DEMO-PRINTER-01</text><text x="889" y="587" fill="#455674" font-family="monospace">192.0.2.21</text><text x="1087" y="587" fill="#758199">Hace 2 min</text>
+    <circle cx="272" cy="633" r="5" fill="#e5a331"/><text x="284" y="637" fill="#536078">Aviso</text><text x="393" y="637" fill="#40506a">Sala de reuniones</text><text x="590" y="637" fill="#25334d" font-weight="700">DEMO-PRINTER-02</text><text x="889" y="637" fill="#455674" font-family="monospace">192.0.2.22</text><text x="1087" y="637" fill="#758199">Hace 3 min</text></g>
+  <rect x="240" y="720" width="1004" height="26" rx="6" fill="#eef2f8"/><text x="257" y="738" fill="#64728a" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".5">VISTA ILUSTRATIVA · DATOS FICTICIOS</text>
+</svg>

@@ -2,6 +2,16 @@
 
 OpenPrintDesk is a WordPress plugin for keeping an inventory of network printers and checking their availability and reported consumable levels. Its interface can follow the WordPress site language or be set to Spanish or English by an administrator.
 
+## Screenshots / Capturas
+
+These are illustrative interface previews with fictional sample data; they are not connected to a live printer inventory.
+
+Estas vistas son ilustrativas y utilizan datos ficticios; no están conectadas a un inventario real de impresoras.
+
+| Administration / Administración | Public directory / Listado público |
+| --- | --- |
+| ![OpenPrintDesk administration dashboard, illustrative sample data](assets/screenshots/admin-overview.svg) | ![OpenPrintDesk read-only printer directory, illustrative sample data](assets/screenshots/public-directory.svg) |
+
 ## Documentation
 
 - [Documentación en español](#documentación-en-español)
