@@ -139,7 +139,7 @@ The dashboard supports CSV import and export. Import accepts comma or semicolon 
 
 ## Release status
 
-The current code version is **0.4.3**. Version **1.0.0** should be tagged after the release review and repository metadata are complete.
+The current code version is **0.4.3**, published as a pre-1.0 preview. It is not the stable 1.0 release. Version **1.0.0** will be tagged after the release review checklist is complete.
 
 ## License / Licencia
 
